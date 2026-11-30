@@ -1,0 +1,25 @@
+# docker compose up --build   then open http://localhost:3000
+#
+#   browser ──> client (nginx :80) ──/api, /mock──> server (Express :4000)
+#                  serves the React build              aggregator + mock CRM and Helpdesk
+#
+# Only nginx is published to the host; the API is reached through it.
+
+services:
+  server:
+    build: ./server
+    environment:
+      PORT: 4000
+      SOURCE_TIMEOUT_MS: 3000
+      # To use real systems instead of the mocks, set CRM_API_URL,
+      # HELPDESK_API_URL, CRM_APP_URL, HELPDESK_APP_URL and ENABLE_MOCKS: "false".
+    restart: unless-stopped
+
+  client:
+    build: ./client
+    ports:
+      - '${APP_PORT:-3000}:80'
+    depends_on:
+      server:
+        condition: service_healthy
+    restart: unless-stopped

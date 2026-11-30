@@ -1,0 +1,11 @@
+# Build context for the root Dockerfile (the single-container image).
+**/node_modules
+**/dist
+**/coverage
+**/npm-debug.log*
+**/.env
+**/.env.*
+server/src/**/*.test.js
+.git
+.playwright-mcp
+docs

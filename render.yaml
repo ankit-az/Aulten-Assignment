@@ -1,0 +1,14 @@
+# Render Blueprint for the live demo: https://render.com/docs/blueprint-spec
+# In Render choose New > Blueprint and pick this repository. It creates one
+# free web service built from the root Dockerfile and redeploys on every push.
+services:
+  - type: web
+    name: employee-task-dashboard
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      - key: SOURCE_TIMEOUT_MS
+        value: '3000'

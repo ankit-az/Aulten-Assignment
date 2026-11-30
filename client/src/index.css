@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+
+:root {
+  color-scheme: light;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: var(--color-slate-50);
+}
