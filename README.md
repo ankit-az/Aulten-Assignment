@@ -13,7 +13,7 @@ A web app that pulls tasks from two mock REST APIs, a **CRM** and a **Helpdesk**
 You need [Docker Desktop](https://www.docker.com/products/docker-desktop/) (or Docker Engine with Compose).
 
 ```bash
-git clone https://github.com/GITHUB_USER/employee-task-dashboard.git
+git clone https://github.com/ankit-az/Aulten-Assignment
 cd employee-task-dashboard
 docker compose up --build
 ```
@@ -89,7 +89,7 @@ render.yaml            Render deployment for the live demo
 
 ## Deploying the demo
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/GITHUB_USER/employee-task-dashboard)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/ankit-az/Aulten-Assignment)
 
 The button (or **New > Blueprint** in Render) builds the root `Dockerfile` on Render's free tier. Free services sleep after 15 minutes without visitors, so the first page load after a break takes about a minute.
 
